@@ -14,7 +14,7 @@ export class LoginPage{
     }
 
     async open() {
-        await this.page.goto('https://www.saucedemo.com/');
+        await this.page.goto('/');
     }
     
     async login(user: string, pass: string){
@@ -23,3 +23,11 @@ export class LoginPage{
         await this.loginButton.click();
     }
 }
+
+/**
+ * Respuestas: 
+ * 1. El navegador abre https://www.saucedemo.com/ porque goto('/') se junta con baseURL.
+ * 2. Parece que al llegar a goto sobre escribe la url y toma la de saucedemo.
+ * 3. Sin .env la config usa https://www.saucedemo.com, el valor después de ??. 
+ * El nombre de la variable está en .env.example
+ */
