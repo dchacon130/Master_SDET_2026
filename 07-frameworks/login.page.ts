@@ -23,3 +23,10 @@ export class LoginPage{
         await this.loginButton.click();
     }
 }
+
+/**
+ * Respuestas: 
+ * 1. Completa la dirección despues de ?? 'https://www.saucedemo.com',
+ * 2. Parece que al llegar a goto sobre escribe la url y toma la de saucedemo.
+ * 3. Usaria la url que esta despues de los ?? y el nombre de las variables estan contenidos en los tests.
+ */
