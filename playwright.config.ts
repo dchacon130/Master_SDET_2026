@@ -35,6 +35,18 @@ export default defineConfig({
   /* Configure projects for major browsers */
   projects: [
     {
+      name: 'setup',
+      testMatch: /.*\.setup\.ts/,
+    },
+    {
+      name: 'chromium-auth',
+      use: {
+        ...devices['Desktop Chrome'],
+        storageState: 'playwright/.auth/standard-user.json',
+      },
+      dependencies: ['setup'],
+    },
+    {
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
     },
