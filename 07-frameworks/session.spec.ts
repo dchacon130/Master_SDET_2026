@@ -10,6 +10,6 @@ test('the inventory opens with the saved session', async ({ page }) => {
    * 1. la sesión sale de ir a ejecutar primero setup que guarda la cookie en standard-user.json
    * 2. falla la prueba con el usuario locked_out_user por que en la sesion de chromium ya estaria tomando
    * la cookie
-   * 3. Carga la pagina de inventory pero tendra un error por que chromium no tiene la configuración de las cookies 
-   * para hacer el login.
+   * 3. Se ve el login. Sin la cookie, Sauce Demo no deja /inventory.html y falla 
+   * toHaveURL porque la URL vuelve a https://www.saucedemo.com/.
    */
